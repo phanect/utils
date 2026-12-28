@@ -1,7 +1,17 @@
 {
-  "javascript.preferences.importModuleSpecifierEnding": "js",
-  "javascript.preferences.quoteStyle": "double",
-  "typescript.preferences.preferTypeOnlyAutoImports": true,
+  "js/ts.preferences.importModuleSpecifierEnding": "js",
+  "js/ts.preferences.quoteStyle": "double",
+  "js/ts.preferences.preferTypeOnlyAutoImports": true,
+
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+
+  // Disable default editor formatters
+  "typescript.format.enable": false,
+  "javascript.format.enable": false,
+  "json.format.enable": false,
+  "json5.format.enable": false,
+  "prettier.enable": false,
 
   "eslint.useFlatConfig": true,
   "eslint.validate": [
@@ -15,26 +25,42 @@
     "html",
     "json",
     "jsonc",
-    "json5",
+    "json5"
   ],
-
-  "editor.formatOnSave": true,
-  "editor.formatOnPaste": true,
-  "editor.defaultFormatter": "dbaeumer.vscode-eslint",
-  "editor.codeActionsOnSave": {
-    "source.fixAll": "never"
-  },
   "eslint.format.enable": true,
   "eslint.codeActionsOnSave.mode": "problems",
-  "eslint.codeActionsOnSave.rules": [
-    "import/order",
-    "@stylistic/arrow-parens",
-    "@stylistic/quotes",
-    "@stylistic/semi",
-    "@stylistic/space-before-blocks",
-    "@stylistic/space-before-function-paren",
-    "@stylistic/space-in-parens"
-  ],
 
-  "prettier.enable": false
+  "[javascript]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[astro]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[svelte]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[vue]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[json5]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  }
 }

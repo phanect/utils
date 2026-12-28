@@ -26,6 +26,14 @@
       "require": "./dist/nodejs.cjs"
     }
   },
+  "scripts": {
+    "build": "tsdown",
+    "lint": "tsc --noEmit && eslint",
+    "fix": "eslint --fix",
+    "test": "vitest run",
+    "clean": "git clean -dX --exclude=\"!mise.local.toml\" --force",
+    "refresh": "pnpm run clean && rm --force ./pnpm-lock.yaml && pnpm install"
+  },
   "devDependencies": {
     "@phanect/configs": "2026.8.29",
     "@phanect/lint": "latest",

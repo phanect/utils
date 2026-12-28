@@ -2,33 +2,6 @@
 node = "26"
 pnpm = "12"
 
-[tasks]
-  [tasks.build]
-  run = "tsdown"
-  env = { NODE_ENV = "production" }
-
-  [tasks.lint]
-  run = [
-    "tsc --noEmit",
-    "eslint"
-  ]
-
-  [tasks.fix]
-  run = "eslint --fix"
-
-  [tasks.test]
-  run = "vitest run"
-
-  [tasks.clean]
-  run = "git clean -dX --exclude=\"!mise.local.toml\" --force"
-
-  [tasks.refresh]
-  depends = [ "clean" ]
-  run = [
-    "rm --force ./pnpm-lock.yaml",
-    "mise install"
-  ]
-
 [hooks]
 postinstall = "pnpm install"
 

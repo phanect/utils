@@ -32,7 +32,7 @@
     "fix": "eslint --fix",
     "test": "vitest run",
     "clean": "git clean -dX --exclude=\"!mise.local.toml\" --force",
-    "refresh": "pnpm run clean && rm --force ./pnpm-lock.yaml && pnpm install && gh actions-lock --relock"
+    "refresh": "pnpm run clean && mise upgrade && rm --force ./pnpm-lock.yaml && pnpm install && gh actions-lock --relock"
   },
   "devDependencies": {
     "@phanect/configs": "2026.8.29",
